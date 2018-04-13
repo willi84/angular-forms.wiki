@@ -1,3 +1,5 @@
+
+# proxy
 ```
 [{
     "context": [
@@ -25,4 +27,27 @@
     "changeOrigin": true
   }
 }]
+```
+# custom matacher
+```
+compare:  (actual: any, styles: {[k: string]: string}|string) => {
+        let allPassed: boolean;
+        if (typeof styles === 'string') {
+          allPassed = true; //getDOM().hasStyle(actual, styles);
+        } else {
+          allPassed = Object.keys(styles).length !== 0;
+          Object.keys(styles).forEach(prop => {
+            allPassed = allPassed && true; //getDOM().hasStyle(actual, prop, styles[prop]);
+          });
+        }
+
+        return {
+          pass: allPassed,
+          get message() {
+            const expectedValueStr = typeof styles === 'string' ? styles : JSON.stringify(styles);
+            return `Expected ${actual.outerHTML} ${!allPassed ? ' ' : 'not '}to contain the
+                      CSS ${typeof styles === 'string' ? 'property' : 'styles'} "${expectedValueStr}"`;
+          }
+        };
+      }     
 ```
