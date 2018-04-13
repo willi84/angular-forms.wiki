@@ -10,3 +10,6 @@ Roadmap
 * rwquest
 * component configuration
 * flag for special validation
+* translations
+* beta-tester
+* platforms
