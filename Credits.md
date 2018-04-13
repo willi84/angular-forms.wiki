@@ -3,3 +3,4 @@ manfred steyer (angular elmeents, sander elias, minko gechev (@mgechev), @mashho
 - talk bonni and sam
 - my colleagues
 - draw.io
+- assim, martin (little chaos), shmuela, nir kaufman, pacsal, webdave, workshops.de, @juristr (Juri Strumpflohner), super kara
