@@ -70,3 +70,18 @@ return {
       };
     }  
 ```
+
+```
+ const result: jasmine.CustomMatcherResult = {
+                    pass: false,
+                    message: ''
+                };
+                for (let i = 0 ; i < actual.length; i++) {
+                    if (actual[i] !== expected[i]) {
+                        result.message = 'Wrong sequence on #' + (i + 1);
+                        return result;
+                    }
+                }
+                result.pass = true;
+                return result
+```
