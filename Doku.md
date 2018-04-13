@@ -16,6 +16,43 @@
 * two-line error messages
 * rename ```.isValid('');``` boolean und model
 * how error model is overwritten?
+* dochblocks response api werte
+* doku reset
+* how to integrate multiple forms (sample, folder)
+* https://angular.io/guide/dependency-injection => how to create instance of service
+* wie man dem service eine nparameter übergibt,w enn er eingebunden wird
+
+* übergabe this, form
+* diagramm für die actions
+
+* ```self.action = (self.action === 'reset') ? self.action : 'shorten'; => why?```
+* getValidationStatus(self) { => rename in hasError
+* equal values?
+```
+self.oldValue = self.control.value;
+self.startValue = self.oldValue; // equal
+```
+* status.servie
+* return
+```
+  Z.65/66
+   return beim ausstiege
+
+     if (self.control) {
+        if (!self.control.errors) {
+        return
+        }
+       }
+    if(blabasdf)
+
+    // reset erklären
+
+// self.action ???
+    if (self.lastAction === 'shorten' && self.control.value === '') {
+                self.showError = '';
+              }
+```
+
 
 
 
