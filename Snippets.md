@@ -51,3 +51,22 @@ compare:  (actual: any, styles: {[k: string]: string}|string) => {
         };
       }     
 ```
+
+```
+return {
+      compare: buildError(false), negativeCompare: buildError(true)};
+
+    function buildError(isNot: boolean) {
+      return function (actual: any, className: string) {
+        return {
+          pass: _.hasClass(actual, className) == !isNot,
+          get message() {
+            return `
+              Expected ${actual.outerHTML} ${isNot ? 'not ' : ''}
+              to contain the CSS class '${className}'
+            `;
+          }
+        };
+      };
+    }  
+```
