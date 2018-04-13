@@ -8,6 +8,7 @@
 * specify the solved issue
 * how solved: travis, tests
 * @foobar
+* custom matcher
 
 
 # Review
