@@ -7,3 +7,12 @@
 
 ## custom form validator
 * https://codecraft.tv/courses/angular/advanced-topics/basic-custom-validators/
+
+
+# 2BeSort
+
+* https://files.slack.com/files-pri/T0JHH3XQQ-F9LQ10ETG/180307-ngserve.jpg
+* https://github.com/angular/angular/issues/20891
+* https://codecraft.tv/courses/angular/forms/model-driven/
+* https://www.youtube.com/watch?v=o1X5ZzFj4JE&t=0s&index=8&list=PLFMi8sXIcHF_6p2zwttrXmDBU6ZDhPA0F
+* https://medium.com/@amcdnl/organizing-your-angular-application-2694ff67d335
