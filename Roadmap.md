@@ -5,7 +5,7 @@ Roadmap
 * decouple from rendere
 * optimize 
   * with ivy
-  * prepack
+  * prepack (https://prepack.io/)
 * component lib
 * rwquest
 * component configuration
