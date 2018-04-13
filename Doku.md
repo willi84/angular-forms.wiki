@@ -3,6 +3,9 @@
 * no change event
 * difference to github (proxy conf, path in env.  prod)
 * what I test and how (e.g. dom)
+* speaking components
+* how to simple configure or create new component
+* specify the solved issue
 
 
 # Review
