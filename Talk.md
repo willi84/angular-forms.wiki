@@ -26,4 +26,11 @@
 * reduce efford for creating new components
 * finetuning validation
 * bundle size
+* test, travis
+
+
+# check terms
+* todo: https://www.youtube.com/watch?v=o1X5ZzFj4JE&t=0s&index=8&list=PLFMi8sXIcHF_6p2zwttrXmDBU6ZDhPA0F
+* FormControl - tracks value and validation statut of individual form control
+* formGroup - tracks value and validity state of a group of FormControl instances
 
