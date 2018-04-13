@@ -4,6 +4,7 @@ Roadmap
 * returned error proceed ```{"ok":0,"error":{"errorcodes":["SOME_ERROR_CODE_EMAIL"],"msg":"some text"}}```
 * browserstack integration
 * decouple from rendere
+* remember initial state
 * optimize 
   * with ivy
   * prepack (https://prepack.io/)
