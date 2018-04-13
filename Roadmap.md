@@ -1,6 +1,7 @@
 Roadmap
 * basic sample
 * extend to select, textarea, radio etc.
+* returned error proceed ```{"ok":0,"error":{"errorcodes":["SOME_ERROR_CODE_EMAIL"],"msg":"some text"}}```
 * browserstack integration
 * decouple from rendere
 * optimize 
