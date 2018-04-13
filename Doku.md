@@ -6,6 +6,7 @@
 * speaking components
 * how to simple configure or create new component
 * specify the solved issue
+* how solved: travis, tests
 
 
 # Review
