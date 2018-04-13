@@ -34,3 +34,28 @@
 * FormControl - tracks value and validation statut of individual form control
 * formGroup - tracks value and validity state of a group of FormControl instances
 
+
+
+# Abstract (Draft)
+
+```
+# Title
+Test driven Reactive Forms with reusable components in action - sample at/for STRATO
+
+# Duration:
+15-30min
+
+# Target Group
+Developer, Interests
+
+# Abstract
+Angular is a framework which enables cross-platform development with the goal of scalability of  enterprise application, supported by a rich platform of tooling for teams.
+But how is the journey to get out of all these "Hello World" samples into real production?
+
+In this talk I want to focus on an open source project for a basic reactive contact form, which could be used in production. This means a test driven approach (also usable without e2e-Tests and Selenium) with  reusable components and a fine-tuned tested validation. I also want to share my learnings.
+
+
+# Language 
+English
+```
+
